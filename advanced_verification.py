@@ -22,7 +22,8 @@ edge_cases = {
     "Heavy Exercise": [140, 97, 38.0],
     "Silent Hypoxia": [80, 85, 36.5],
     "Hypothermia": [65, 95, 33.0],
-    "Infection/Fever": [85, 96, 39.8]
+    "Infection/Fever": [85, 96, 39.8],
+    "Warning": [90, 95, 29.0]
 }
 
 alert_mapping = {0: "GREEN (Safe)", 1: "YELLOW (Warning)", 2: "RED (Critical)"}

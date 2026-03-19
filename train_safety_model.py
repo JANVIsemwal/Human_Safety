@@ -7,7 +7,8 @@ import joblib
 def main():
     df = pd.read_csv('final_health_dataset.csv')
     
-    X = df[['HR', 'SpO2', 'Temp']]
+    # 4th Context Feature included here:
+    X = df[['HR', 'SpO2', 'Temp', 'Is_Trekking']]
     y = df['Label']
 
     X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
