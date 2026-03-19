@@ -13,7 +13,7 @@ def main():
         return
 
     # Define the input type (3 features: HR, SpO2, Temp as floats)
-    initial_type = [('float_input', FloatTensorType([None, 3]))]
+    initial_type = [('float_input', FloatTensorType([None, 4]))]
 
     # Convert the scikit-learn model to ONNX format
     print(f"Converting {model_path} to ONNX format...")
